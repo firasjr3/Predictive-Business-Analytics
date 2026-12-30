@@ -1,0 +1,11 @@
+Order ID,Order Date,Ship Date,Ship Mode,Customer ID,Customer Name,Segment,City,State,Postal Code,Region,Category,Sub-Category,Sales,Quantity,Discount,Profit
+ORD-001,2023-01-15,2023-01-20,Standard Class,CUST-01,Alice Smith,Consumer,New York,New York,10001,East,Technology,Phones,500.00,2,0.1,100.00
+ORD-001,2023-01-15,2023-01-20,Standard Class,CUST-01,Alice Smith,Consumer,New York,New York,10001,East,Office Supplies,Binders,50.00,5,0.0,15.00
+ORD-002,2023-02-10,2023-02-12,Second Class,CUST-02,Bob Johnson,Corporate,Los Angeles,California,90001,West,Furniture,Chairs,1200.00,4,0.2,-50.00
+ORD-003,2023-03-05,2023-03-06,First Class,CUST-03,Charlie Brown,Home Office,Chicago,Illinois,60601,Central,Technology,Accessories,150.00,1,0.0,40.00
+ORD-004,2023-04-20,2023-04-25,Standard Class,CUST-01,Alice Smith,Consumer,New York,New York,10001,East,Furniture,Tables,800.00,1,0.3,-150.00
+ORD-005,2023-05-12,2023-05-15,Second Class,CUST-04,Diana Prince,Consumer,Houston,Texas,77001,Central,Office Supplies,Paper,30.00,10,0.2,10.00
+ORD-005,2023-05-12,2023-05-15,Second Class,CUST-04,Diana Prince,Consumer,Houston,Texas,77001,Central,Office Supplies,Art,25.00,5,0.0,8.00
+ORD-006,2023-06-01,2023-06-05,Standard Class,CUST-05,Eve Davis,Corporate,Seattle,Washington,98101,West,Technology,Machines,2500.00,1,0.4,-500.00
+ORD-007,2023-07-22,2023-07-24,First Class,CUST-02,Bob Johnson,Corporate,Los Angeles,California,90001,West,Office Supplies,Storage,120.00,3,0.0,30.00
+ORD-008,2023-08-10,2023-08-15,Standard Class,CUST-06,Frank Castle,Home Office,Miami,Florida,33101,South,Furniture,Furnishings,80.00,4,0.2,5.00
